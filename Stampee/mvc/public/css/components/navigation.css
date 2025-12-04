@@ -1,0 +1,101 @@
+.nav {
+  display: flex;
+  background-color: #132a4b;
+  padding: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.logo img {
+  width: 150px;
+  cursor: pointer;
+}
+
+.nav-gauche a,
+.nav-droite a {
+  color: #e3ded3;
+  font-family: "Tinos", serif;
+  text-decoration: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.nav-gauche a:hover {
+  text-decoration: underline;
+}
+
+.nav-gauche {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.nav-gauche ul {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 5px;
+}
+
+.nav-principal {
+  gap: 20px;
+}
+
+.nav-mobile {
+  display: none;
+}
+
+.nav-droite {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.menu-deroulant {
+  position: relative;
+}
+
+.menu-deroulant ul {
+  background-color: #132a4b;
+  position: absolute;
+  top: 100%;
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.menu-deroulant li {
+  padding: 10px;
+}
+
+.menu-deroulant:not(:hover) ul {
+  display: none;
+}
+
+.menu-deroulant li:hover {
+  background-color: #0c1b31;
+  border-radius: 5px;
+}
+
+@media (max-width: 900px) {
+  .nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .nav-mobile {
+    display: flex;
+    padding: 20px;
+  }
+
+  .nav-droite {
+    display: none;
+  }
+}
