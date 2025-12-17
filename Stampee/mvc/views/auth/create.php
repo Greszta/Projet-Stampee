@@ -15,10 +15,10 @@
             <form method="post">
                 <h2>Login</h2>
                 <label>Username
-                    <input type="text" name="username" value="{{user.username}}">
+                    <input class="form-input" type="text" name="username" value="{{user.username}}">
                 </label>
                 <label>Password
-                    <input type="password" name="password" >
+                    <input class="form-input" type="password" name="password" >
                 </label>
                 <input type="submit" class="btn" value="Login">
             </form>

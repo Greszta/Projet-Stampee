@@ -1,0 +1,171 @@
+.catalogue-titre {
+  display: flex;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.filtre {
+  display: inline-block;
+  min-width: fit-content;
+  margin-top: 20px;
+}
+.fleche-deroulant {
+  display: none;
+}
+
+.filtre h1 {
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-family: "Noto Serif";
+}
+
+.filtre h2 {
+  padding: 5px;
+  font-family: "Tinos";
+  font-size: 20px;
+}
+
+.filtre li {
+  list-style: none;
+  padding: 10px;
+  font-family: "Source Serif 4", serif;
+  font-size: 14px;
+
+  padding-top: 5px;
+  padding-bottom: 5px;
+  cursor: pointer;
+}
+
+.conteniteur-filtre {
+  border-radius: 4px;
+  border: 1px solid #bcb7ac;
+  background-color: #f1ebde9b;
+  margin-bottom: 20px;
+}
+
+.filtre input {
+  display: inline-flex;
+
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+li:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .conteniteur-filtre {
+    display: none;
+  }
+
+  .fleche-deroulant {
+    display: inline;
+  }
+
+  .filtre h2 {
+    cursor: pointer;
+  }
+}
+
+.pages {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.pages span {
+  background-color: #f1ebde;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: "Source Serif 4", serif;
+}
+
+.pages button {
+  background-color: #f1ebde;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+
+  font-family: "Source Serif 4", serif;
+
+  cursor: pointer;
+}
+
+.actif {
+  background-color: #beb5a4 !important;
+}
+
+.contenu-droite-filtre {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 40px;
+}
+
+.contenu-principal-filtre {
+  display: flex;
+  gap: 20px;
+}
+
+.contenu-droite-filtre {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 40px;
+}
+
+.carte-filtre a {
+  text-decoration: none;
+  color: black;
+}
+
+.carte-filtre {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+  width: 30ch;
+  min-height: 300px;
+
+  border: 2px solid #bcb7ac;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.carte-filtre img {
+  max-width: 100%;
+  height: auto;
+}
+
+.carte-filtre p {
+  font-size: 16px;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  font-family: "Source Serif 4", serif;
+}
+
+.carte-filtre p:first-of-type:hover {
+  text-decoration: underline;
+}
+
+.carte-filtre span {
+  font-size: 14px;
+}
+
+.carte-filtre .prix {
+  font-weight: 700;
+}
+
+.carte-filtre .bas-carte {
+  margin-top: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.bas-carte {
+  flex-direction: row;
+}

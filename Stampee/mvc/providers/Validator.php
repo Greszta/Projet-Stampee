@@ -64,6 +64,13 @@ class Validator {
         return $this;
     }
 
+    public function minValue($min){
+        if(!is_numeric($this->value) || $this->value < $min) {
+            $this->errors[$this->key]="$this->name doit être superieur à $min.";
+        }
+        return $this;
+    }
+
     //regles fin
     
     public function isSuccess(){

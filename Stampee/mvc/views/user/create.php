@@ -12,19 +12,19 @@
                 </div>
     <div class="formulaire">
         <div class="contenu">
-            <form method="post">
+            <form class="" method="post">
                 <h2>Nouveau Utilisateur</h2>
                 <label>Nom
-                    <input type="text" name="name" value="{{user.name}}">
+                    <input class="form-input" type="text" name="name" value="{{user.name}}">
                 </label>
                 <label>Username
-                    <input type="text" name="username" value="{{user.username}}">
+                    <input class="form-input" type="text" name="username" value="{{user.username}}">
                 </label>
                 <label>Password
-                    <input type="password" name="password" >
+                    <input class="form-input" type="password" name="password" >
                 </label>
                 <label>Email
-                    <input type="email" name="email" value="{{user.email}}">
+                    <input class="form-input" type="email" name="email" value="{{user.email}}">
                 </label>
                  <label>Privilege
                     <select name="privilege_id">

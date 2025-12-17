@@ -16,7 +16,6 @@ class UserController {
     }
 
     public function store($data){
-         print_r($data);
         $validator = new Validator;
         $validator->field('name', $data['name'])->min(2)->max(50);
         $validator->field('username', $data['username'])->required()->max(50);
@@ -30,7 +29,7 @@ class UserController {
             
            $insert = $user->insert($data);
            if($insert){
-                return view::redirect('home');
+                return view::redirect('login');
            }else{
                 return view::render('error');
            }

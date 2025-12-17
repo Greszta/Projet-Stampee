@@ -22,7 +22,7 @@ class AuthController {
             $user = new User;
             $checkuser = $user->checkUser($data['username'], $data['password']);
             if($checkuser){
-               return View::redirect('home');
+               return View::redirect('encheres');
             }else{
                 $errors['message'] = "Please check yoru credentials";
                 return view::render('auth/create', ['errors'=>$errors, 'user' =>$data]); 
@@ -36,6 +36,6 @@ class AuthController {
     }
     public function delete(){
         session_destroy();
-        return View::redirect('home');
+        return View::redirect('encheres');
     }
 }

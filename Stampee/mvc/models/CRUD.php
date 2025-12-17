@@ -11,7 +11,7 @@ abstract class CRUD extends \PDO {
         if($field == null){
             $field = $this->primaryKey;
         }
-        $sql = "SELECT * FROM $this->table ORDER BY $field $order";
+        $sql = "SELECT * FROM $this->table ORDER BY 'id' $order";
         $stmt = $this->query($sql);
         return $stmt->fetchAll();
     }
@@ -99,6 +99,21 @@ abstract class CRUD extends \PDO {
             return false;
         }
     }
+
+    public function selectWhere($field, $value, $order='ASC') {
+        $sql = "SELECT * FROM $this->table WHERE $field = :value ORDER BY $this->primaryKey $order";
+        $stmt = $this->prepare($sql);
+        $stmt->bindValue(':value', $value);
+        $stmt->execute();
+        return $stmt->fetchAll();
+    }
+
+    public function find($id) {
+        $stmt = $this->prepare("SELECT * FROM {$this->table} WHERE id = ?");
+        $stmt->execute([$id]);
+        return $stmt->fetch();
+    }
+
 }
 
 ?>

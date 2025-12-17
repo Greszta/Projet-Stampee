@@ -1,7 +1,6 @@
 </main>
     <footer>
       <div class="retour">
-        <h3>Retour en haut</h3>
       </div>
       <div class="contenu-footer">
         <div>

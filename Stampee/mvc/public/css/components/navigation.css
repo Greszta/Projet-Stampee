@@ -1,6 +1,6 @@
 .nav {
   display: flex;
-  background-color: #132a4b;
+  background-color: var(--couleur-primaire);
   padding: 10px;
   padding-left: 30px;
   padding-right: 30px;
@@ -14,7 +14,7 @@
 .nav-gauche a,
 .nav-droite a {
   color: #e3ded3;
-  font-family: "Tinos", serif;
+  font-family: var(--police-corps);
   text-decoration: none;
   padding: 10px;
   cursor: pointer;
@@ -56,7 +56,7 @@
 }
 
 .menu-deroulant ul {
-  background-color: #132a4b;
+  background-color: var(--couleur-primaire);
   position: absolute;
   top: 100%;
   width: max-content;

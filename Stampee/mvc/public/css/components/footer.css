@@ -1,7 +1,7 @@
 footer {
-  background-color: #132a4b;
+  background-color: var(--couleur-primaire);
   color: aliceblue;
-  font-family: "Tinos", serif;
+  font-family: var(--police-corps);
   text-align: center;
 }
 
